@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Risk Monitor</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .feature {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #007bff;
+        }
+        .cta {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            margin: 0 10px;
+        }
+        .btn:hover {
+            background: #0056b3;
+        }
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .tech-item {
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Stock Risk Monitor</h1>
+        
+        <p style="text-align: center; font-size: 1.2em; color: #666;">
+            Real-time stock sentiment analysis and risk monitoring system
+        </p>
+        
+        <div class="feature">
+            <h3>Real-time News Analysis</h3>
+            <p>Fetches and analyzes news from multiple sources including NewsAPI, Finnhub, and Yahoo Finance to provide comprehensive market sentiment analysis.</p>
+        </div>
+        
+        <div class="feature">
+            <h3>Sentiment Scoring</h3>
+            <p>Uses VADER sentiment analysis for accurate sentiment detection and scoring of news articles and market sentiment.</p>
+        </div>
+        
+        <div class="feature">
+            <h3>Stock Discovery</h3>
+            <p>Automatically identifies stocks mentioned in news articles and tracks their sentiment over time.</p>
+        </div>
+        
+        <div class="feature">
+            <h3>Risk Assessment</h3>
+            <p>Calculates Sentiment Risk Index (SRI) for each stock to help assess investment risk based on news sentiment.</p>
+        </div>
+        
+        <div class="feature">
+            <h3>Interactive Dashboard</h3>
+            <p>Clean, dark-mode UI with real-time updates showing market overview, top performers, and individual stock analysis.</p>
+        </div>
+        
+        <div class="tech-stack">
+            <div class="tech-item">
+                <strong>Backend</strong><br>
+                FastAPI, Python
+            </div>
+            <div class="tech-item">
+                <strong>Frontend</strong><br>
+                Streamlit, Plotly
+            </div>
+            <div class="tech-item">
+                <strong>Analysis</strong><br>
+                VADER, Pandas
+            </div>
+            <div class="tech-item">
+                <strong>Data</strong><br>
+                NewsAPI, Finnhub
+            </div>
+        </div>
+        
+        <div class="cta">
+            <a href="https://github.com/yourusername/stock-risk-monitor" class="btn">View on GitHub</a>
+            <a href="https://github.com/yourusername/stock-risk-monitor#quick-start" class="btn">Get Started</a>
+        </div>
+        
+        <h2>Quick Start</h2>
+        <ol>
+            <li>Clone the repository: <code>git clone https://github.com/yourusername/stock-risk-monitor.git</code></li>
+            <li>Install dependencies: <code>pip install -r requirements.txt</code></li>
+            <li>Set up environment variables (see README)</li>
+            <li>Run the application: <code>python start.py</code></li>
+            <li>Access the dashboard at <code>http://localhost:8501</code></li>
+        </ol>
+        
+        <h2>API Documentation</h2>
+        <p>Once running, access the interactive API documentation at:</p>
+        <ul>
+            <li>API Docs: <code>http://localhost:8001/docs</code></li>
+            <li>Health Check: <code>http://localhost:8001/health</code></li>
+        </ul>
+        
+        <h2>Disclaimer</h2>
+        <p style="background: #fff3cd; padding: 15px; border-radius: 6px; border-left: 4px solid #ffc107;">
+            This tool is for educational and research purposes only. It should not be used as the sole basis for investment decisions. Always consult with a qualified financial advisor before making investment decisions.
+        </p>
+    </div>
+</body>
+</html>
